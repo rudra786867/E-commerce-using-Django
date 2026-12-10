@@ -38,7 +38,8 @@
         {% else %}
         <p class="text-red-500">Out of stock</p>
         {% endif %}
-        <button class="w-full bg-yellow-400 text-black font-semibold py-2 rounded-lg">Add to Cart</button>
+        <button class="w-full bg-yellow-400 text-black font-semibold py-2 rounded-lg" id="atc" >
+            Add to Cart</button>
         <button class="w-full bg-gray-900 text-white font-semibold py-2 rounded-lg">Buy Now</button>
         <p class="text-sm text-green-500">
             sold by:Abc Company Pvt Ltd
@@ -50,5 +51,10 @@
 
 
 </div>
+<script>
+    $(document).on("click","#atc",function(e){
+        console.log("Add to cart is clicked")
+    })
+    </script>
 
 {% endblock %}
